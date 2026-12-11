@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zaneta Zaskiamelia Sofyan - Portfolio</title>
+    <meta name="description" content="Portfolio of Zaneta Zaskiamelia Sofyan, Computer Education student, technology enthusiast, and HR specialist.">
+    <meta name="theme-color" content="#0B0F1A">
+    <meta property="og:title" content="Zaneta Zaskiamelia Sofyan - Portfolio">
+    <meta property="og:description" content="Portfolio of Zaneta Zaskiamelia Sofyan, Computer Education student, technology enthusiast, and HR specialist.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="[PLACEHOLDER: Add absolute Open Graph image URL]">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Zaneta Zaskiamelia Sofyan - Portfolio">
+    <meta name="twitter:description" content="Portfolio of Zaneta Zaskiamelia Sofyan, Computer Education student, technology enthusiast, and HR specialist.">
+    <meta name="twitter:image" content="[PLACEHOLDER: Add absolute Twitter card image URL]">
+    <link rel="icon" href="[PLACEHOLDER: Add favicon path]">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dist/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-navy text-white antialiased">
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar fixed inset-x-0 top-0 z-50 border-b border-transparent" aria-label="Primary navigation">
+        <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8">
+            <a href="#home" class="navbar-logo text-xl font-bold tracking-[0.12em]" aria-label="PORTOFOLIO home">PORTOFOLIO</a>
+            <div class="hidden items-center gap-1 lg:flex">
+                <ul class="flex items-center gap-1" id="desktop-menu">
+                    <li><a href="#home" class="nav-link" data-section="home" data-i18n="nav-home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-section="about" data-i18n="nav-about">About</a></li>
+                    <li><a href="#skills" class="nav-link" data-section="skills" data-i18n="nav-skills">Skills</a></li>
+                    <li><a href="#projects" class="nav-link" data-section="projects" data-i18n="nav-projects">Projects</a></li>
+                    <li><a href="#experience" class="nav-link" data-section="experience" data-i18n="nav-experience">Experience</a></li>
+                    <li><a href="#sharing" class="nav-link" data-section="sharing" data-i18n="nav-sharing">Sharing</a></li>
+                    <li><a href="#achievements" class="nav-link" data-section="achievements" data-i18n="nav-achievements">Achievements</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact" data-i18n="nav-contact">Contact</a></li>
+                </ul>
+                <button id="language-toggle" class="icon-button inline-flex ml-2" type="button" aria-label="Switch language" title="Switch language">EN</button>
+                <button id="theme-toggle" class="icon-button inline-flex" type="button" aria-label="Switch to light mode" title="Switch theme">
+                    <span class="theme-icon" aria-hidden="true">☾</span>
+                </button>
+            </div>
+            <button class="menu-toggle icon-button inline-flex lg:hidden" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+            </button>
+            <button id="command-open" class="icon-button inline-flex ml-2 lg:hidden" type="button" aria-label="Open command palette" title="Open command palette" data-i18n-aria="command-open" data-i18n-title="command-open">
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4 4"></path></svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu lg:hidden" aria-hidden="true">
+            <ul class="mx-auto flex max-w-7xl flex-col px-5 pb-5">
+                <li><a href="#home" class="nav-link mobile-nav-link" data-section="home" data-i18n="nav-home">Home</a></li>
+                <li><a href="#about" class="nav-link mobile-nav-link" data-section="about" data-i18n="nav-about">About</a></li>
+                <li><a href="#skills" class="nav-link mobile-nav-link" data-section="skills" data-i18n="nav-skills">Skills</a></li>
+                <li><a href="#projects" class="nav-link mobile-nav-link" data-section="projects" data-i18n="nav-projects">Projects</a></li>
+                <li><a href="#experience" class="nav-link mobile-nav-link" data-section="experience" data-i18n="nav-experience">Experience</a></li>
+                <li><a href="#sharing" class="nav-link mobile-nav-link" data-section="sharing" data-i18n="nav-sharing">Sharing</a></li>
+                <li><a href="#achievements" class="nav-link mobile-nav-link" data-section="achievements" data-i18n="nav-achievements">Achievements</a></li>
+                <li><a href="#contact" class="nav-link mobile-nav-link" data-section="contact" data-i18n="nav-contact">Contact</a></li>
+            </ul>
+            <div class="mobile-controls mx-auto flex max-w-7xl gap-2 px-5 pb-5">
+                <button id="language-toggle-mobile" class="icon-button inline-flex" type="button" aria-label="Switch language" title="Switch language">EN</button>
+                <button id="theme-toggle-mobile" class="icon-button inline-flex" type="button" aria-label="Switch to light mode" title="Switch theme">
+                    <span class="theme-icon" aria-hidden="true">☾</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero relative flex min-h-screen items-center overflow-hidden px-5 sm:px-8">
+        <div id="network-container" class="hero-canvas absolute inset-0" aria-hidden="true"></div>
+        <div class="hero-content relative z-10 mx-auto w-full max-w-7xl">
+            <div class="hero-layout">
+                <div class="hero-copy py-28">
+                    <p class="hero-eyebrow reveal mb-5 text-sm font-semibold uppercase tracking-[0.24em] text-cyan" data-i18n="hero-eyebrow">People · Learning · Technology</p>
+                    <h1 class="hero-title reveal text-4xl font-bold leading-[1.08] sm:text-6xl lg:text-7xl">Zaneta Zaskiamelia Sofyan</h1>
+                    <p class="hero-tagline reveal mt-6 max-w-2xl text-base text-slate-300 sm:text-xl" data-i18n="hero-tagline">Computer Education Student | Tech Enthusiast | HR Specialist</p>
+                    <button class="cta-button magnetic-button reveal mt-10" type="button">
+                        <span data-i18n="cta">Explore My Work</span>
+                        <span class="button-arrow" aria-hidden="true">↓</span>
+                    </button>
+                </div>
+                <div class="hero-visual reveal">
+                    <div id="shape-container" class="shape-canvas hero-shape" aria-hidden="true"></div>
+                    <div class="hero-photo-frame">
+                        <img id="hero-photo" alt="Photo of Zaneta Zaskiamelia Sofyan" data-i18n-alt="hero-photo-alt" width="420" height="560" decoding="async" fetchpriority="high">
+                    </div>
+                    <div class="hero-skill-chips" aria-label="Skills">
+                        <span class="hero-skill-chip chip-one" data-i18n="soft-data-learning">Data-informed Learning</span>
+                        <span class="hero-skill-chip chip-two" data-i18n="soft-curriculum">Curriculum Development</span>
+                        <span class="hero-skill-chip chip-three" data-i18n="soft-research">Research and Analysis</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-space">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8">
+            <h2 class="section-title reveal" data-i18n="about-heading">About Me</h2>
+            <div class="photo-gallery reveal mt-12">
+                <button class="gallery-control" id="gallery-prev" type="button" aria-label="Previous photo" data-i18n-aria="gallery-previous">‹</button>
+                <div class="gallery-track" id="gallery-track" tabindex="0" role="list" aria-label="Photo gallery" data-i18n-aria="gallery-label"></div>
+                <button class="gallery-control" id="gallery-next" type="button" aria-label="Next photo" data-i18n-aria="gallery-next">›</button>
+            </div>
+            <div class="gallery-lightbox" id="gallery-lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo lightbox" data-i18n-aria="gallery-lightbox">
+                <button class="lightbox-close" type="button" aria-label="Close photo" data-i18n-aria="gallery-close">×</button>
+                <button class="lightbox-control lightbox-prev" type="button" aria-label="Previous photo" data-i18n-aria="gallery-previous">‹</button>
+                <figure class="lightbox-figure">
+                    <img id="lightbox-image" alt="" data-i18n-alt="gallery-image-alt" data-i18n-index="">
+                    <figcaption id="lightbox-caption" aria-live="polite"></figcaption>
+                </figure>
+                <button class="lightbox-control lightbox-next" type="button" aria-label="Next photo" data-i18n-aria="gallery-next">›</button>
+            </div>
+            <div class="glass-card about-content reveal mt-10 p-6 sm:p-8">
+                <p class="about-text text-sm leading-8 text-slate-300 sm:text-base" data-i18n="about-text">
+                    I am Zaneta Zaskiamelia Sofyan, a Computer Education student with a strong focus on the intersection of Education, Technology, and Human Resource Development.
+
+I am passionate about designing impactful learning experiences, developing digital education systems, and optimizing human performance through structured training and data-driven approaches.
+
+With hands-on experience leading cross-functional teams, managing learning programs, and developing academic frameworks, I have worked on various initiatives related to Learning &amp; Development, performance management, and EdTech innovation. My background combines technical skills in web development and data tools with strong leadership, communication, and strategic thinking abilities.
+
+I aspire to become a changemaker in the education and HR ecosystem, leveraging technology to create scalable learning solutions and empower individuals to reach their full potential.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-space">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8">
+            <h2 class="section-title reveal" data-i18n="skills-heading">Skills</h2>
+            <div class="skills-panel glass-card reveal mt-12">
+                <div class="skills-tabs" role="tablist" aria-label="Skills categories" data-i18n-aria="skills-tabs-label">
+                    <button class="skills-tab active" id="tab-hr" type="button" role="tab" aria-selected="true" aria-controls="skills-tabpanel" data-skill-tab="hr" data-i18n="tab-hr">HR &amp; People</button>
+                    <button class="skills-tab" id="tab-tech" type="button" role="tab" aria-selected="false" aria-controls="skills-tabpanel" data-skill-tab="tech" data-i18n="tab-tech" tabindex="-1">Tech</button>
+                </div>
+                <div class="skills-tabpanel" id="skills-tabpanel" role="tabpanel" aria-labelledby="tab-hr" tabindex="0"></div>
+            </div>
+            <div class="skills-category reveal mt-16">
+                <h3 class="skills-subtitle" data-i18n="soft-skills">Soft Skills</h3>
+                <div class="soft-skills-grid">
+                    <div class="soft-skill-card"><span data-i18n="soft-data-learning">Data-informed Learning</span></div>
+                    <div class="soft-skill-card"><span data-i18n="soft-strategy">Strategy planning</span></div>
+                    <div class="soft-skill-card"><span data-i18n="soft-teamwork">Collaborate Teamwork</span></div>
+                    <div class="soft-skill-card"><span data-i18n="soft-navigation">Time and Team Navigation</span></div>
+                    <div class="soft-skill-card"><span data-i18n="soft-speaking">Public Speaking</span></div>
+                    <div class="soft-skill-card"><span data-i18n="soft-research">Research and Analysis</span></div>
+                    <div class="soft-skill-card"><span data-i18n="soft-marketing">Digital marketing Enthusiast</span></div>
+                    <div class="soft-skill-card"><span data-i18n="soft-curriculum">Curriculum Development</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-space">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8">
+            <h2 class="section-title reveal" data-i18n="projects-heading">Featured Projects</h2>
+            <div class="projects-grid mt-12">
+                <article class="project-card tilt-card reveal" tabindex="0" role="button" aria-haspopup="dialog" aria-controls="project-modal" data-project-key="project-kmeans">
+                    <div class="project-image"><img src="project/kmeans.png" alt="Project 1" loading="lazy" width="640" height="360"></div>
+                    <h3 class="project-title" data-i18n="project-kmeans-title">K-Means Clustering</h3>
+                    <p class="project-description" data-i18n="project-kmeans-desc">This project analyzes customer shopping behavior using machine learning to create distinct customer groups. By understanding these groups, businesses can create personalized offers and improve customer loyalty, ultimately boosting sales and engagement</p>
+                </article>
+                <article class="project-card tilt-card reveal" tabindex="0" role="button" aria-haspopup="dialog" aria-controls="project-modal" data-project-key="project-pa">
+                    <div class="project-image"><img src="project/pa.png" alt="Project 2" loading="lazy" width="640" height="360"></div>
+                    <h3 class="project-title" data-i18n="project-pa-title">PA (Personal Appraciate)</h3>
+                    <p class="project-description" data-i18n="project-pa-desc">Performance Appraisal System – Ousean School
+Managed performance evaluation for 60+ individuals, including dashboard tracking and monitoring visits, contributing to 10+ organizational awards.</p>
+                </article>
+                <article class="project-card tilt-card reveal" tabindex="0" role="button" aria-haspopup="dialog" aria-controls="project-modal" data-project-key="project-nalara">
+                    <div class="project-image"><img src="project/nalara.png" alt="Project 3" loading="lazy" width="640" height="360"></div>
+                    <h3 class="project-title" data-i18n="project-nalara-title">Nalara App</h3>
+                    <p class="project-description" data-i18n="project-nalara-desc">Nalara - Web-Based Library Management System
+Developed a web-based application for book lending and management, enabling users to browse, borrow, and track books efficiently through a structured and user-friendly system.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section-space">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8">
+            <h2 class="section-title reveal" data-i18n="experience-heading">Experience &amp; Internships</h2>
+            <div class="experience-grid mt-12">
+                <article class="experience-card reveal">
+                    <div class="experience-image"><img src="expe/telkom.png" alt="Experience 1" loading="lazy" width="640" height="360"></div>
+                    <h3 class="experience-title">PT TELKOM AKSES SAMARINDA</h3>
+                    <p class="experience-description"><strong data-i18n="experience-telkom-role">Admin Intern – PT Telkom Akses</strong><br><span data-i18n="experience-telkom-desc">Supported administrative operations within the construction division, handling data entry, documentation, and inventory updates. Gained hands-on experience in managing technical data, improving accuracy, and supporting daily operational workflows.</span></p>
+                </article>
+                <article class="experience-card reveal">
+                    <div class="experience-image"><img src="expe/ousean.png" alt="Experience 2" loading="lazy" width="640" height="360"></div>
+                    <h3 class="experience-title">PT OUSEAN GLOBAL DIGITAL</h3>
+                    <p class="experience-description"><strong data-i18n="experience-ousean-role">Organizational Development Intern – Ousean School</strong><br><span data-i18n="experience-ousean-desc">Earned 10+ performance awards (including Best of the Month – 2 consecutive months) and served as PIC of Performance Appraisal, evaluating individual performance and supporting data-driven talent development.</span></p>
+                </article>
+                <article class="experience-card reveal">
+                    <div class="experience-image"><img src="expe/iep.png" alt="Experience 3" loading="lazy" width="640" height="360"></div>
+                    <h3 class="experience-title">IEP INDONESIA</h3>
+                    <p class="experience-description"><strong data-i18n="experience-iep-role">Chief Executive Officer – IEP Indonesia</strong><br><span data-i18n="experience-iep-desc">Led 40+ team members, driving program execution, operational management, and strategic initiatives, including the implementation of structured systems and a digital bootcamp program.</span></p>
+                </article>
+                <article class="experience-card reveal">
+                    <div class="experience-image"><img src="expe/marketers.jpeg" alt="Experience 3" loading="lazy" width="640" height="360"></div>
+                    <h3 class="experience-title">marketeers indonesia</h3>
+                    <p class="experience-description" data-i18n="experience-marketeers-desc">Represented Marketeers as a campus ambassador, leading engagement initiatives and increasing program awareness through community outreach and digital communication.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teaching & Speaking Section -->
+    <section id="sharing" class="section-space">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8">
+            <h2 class="section-title reveal" data-i18n="sharing-heading">Teaching &amp; Speaking</h2>
+            <div class="sharing-stats reveal" aria-label="Teaching and speaking statistics" data-i18n-aria="sharing-stats-label">
+                <div class="sharing-stat glass-card">
+                    <span class="sharing-stat-count" id="sharing-teaching-count">0</span>
+                    <span class="sharing-stat-label" data-i18n="sharing-stat-teaching">Teaching activities</span>
+                </div>
+                <div class="sharing-stat glass-card">
+                    <span class="sharing-stat-count" id="sharing-speaking-count">0</span>
+                    <span class="sharing-stat-label" data-i18n="sharing-stat-speaking">Speaking events</span>
+                </div>
+            </div>
+            <div class="sharing-panel glass-card reveal mt-8">
+                <div class="sharing-tabs" id="sharing-tabs" role="tablist" aria-label="Teaching and speaking categories" data-i18n-aria="sharing-tabs-label">
+                    <span class="sharing-tab-indicator" aria-hidden="true"></span>
+                    <button class="sharing-tab active" id="sharing-tab-teaching" type="button" role="tab" aria-selected="true" aria-controls="sharing-panel-teaching" data-sharing-tab="teaching" data-i18n="sharing-tab-teaching">Mengajar / Teaching</button>
+                    <button class="sharing-tab" id="sharing-tab-speaking" type="button" role="tab" aria-selected="false" aria-controls="sharing-panel-speaking" tabindex="-1" data-sharing-tab="speaking" data-i18n="sharing-tab-speaking">Pembicara / Speaker</button>
+                </div>
+                <div class="sharing-content">
+                    <p class="sharing-filter-label" data-i18n="sharing-filter-label">Filter by tag</p>
+                    <div class="sharing-filters" id="sharing-filters" role="group" aria-label="Filter sharing activities" data-i18n-aria="sharing-filter-group"></div>
+                    <div class="sharing-tabpanel" id="sharing-panel-teaching" role="tabpanel" aria-labelledby="sharing-tab-teaching" tabindex="0">
+                        <div class="sharing-card-grid" id="sharing-teaching-grid"></div>
+                        <p class="sharing-empty" id="sharing-teaching-empty" hidden><span class="sharing-empty-icon" aria-hidden="true">✦</span><span data-i18n="sharing-empty-teaching">No teaching activities to show yet.</span></p>
+                    </div>
+                    <div class="sharing-tabpanel" id="sharing-panel-speaking" role="tabpanel" aria-labelledby="sharing-tab-speaking" tabindex="0" hidden>
+                        <div class="sharing-card-grid" id="sharing-speaking-grid"></div>
+                        <p class="sharing-empty" id="sharing-speaking-empty" data-i18n="sharing-empty-speaking" hidden>No speaking activities are ready to display yet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="section-space">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8">
+            <h2 class="section-title reveal" data-i18n="achievements-heading">Achievements</h2>
+            <div class="achievements-grid mt-12">
+                <article class="achievement-card tilt-card reveal">
+                    <div class="achievement-icon" aria-hidden="true">★</div>
+                    <h3 class="achievement-title" data-i18n="achievement-top9-title">Top 9 Finalist – Jakarta Business Case Competition 2025</h3>
+                    <p class="achievement-description" data-i18n="achievement-top9-desc">Led the development of ERB Nexus Strategy, a comprehensive solution integrating EPR policy, SustainChain ecosystem, AI-powered battery traceability &amp; recycling hub, and bioleaching technology to address environmental challenges and accelerate Indonesia’s pathway toward Net Zero Emission 2060.</p>
+                </article>
+                <article class="achievement-card tilt-card reveal">
+                    <div class="achievement-icon" aria-hidden="true">★</div>
+                    <h3 class="achievement-title" data-i18n="achievement-favorite-title">Favorite Final Project Award – Future Skills Indonesia x TLC Indonesia x UGM (2025)</h3>
+                    <p class="achievement-description" data-i18n="achievement-favorite-desc">Achieved recognition for developing a solution-oriented final project with strong strategic thinking, innovative execution, and measurable impact in addressing real-world problems.</p>
+                </article>
+                <article class="achievement-card tilt-card reveal">
+                    <div class="achievement-icon" aria-hidden="true">★</div>
+                    <h3 class="achievement-title" data-i18n="achievement-favorite-title">Favorite Final Project Award – Future Skills Indonesia x TLC Indonesia x UGM (2025)</h3>
+                    <p class="achievement-description" data-i18n="achievement-favorite-desc">Achieved recognition for developing a solution-oriented final project with strong strategic thinking, innovative execution, and measurable impact in addressing real-world problems.</p>
+                </article>
+                <article class="achievement-card tilt-card reveal">
+                    <div class="achievement-icon" aria-hidden="true">★</div>
+                    <h3 class="achievement-title" data-i18n="achievement-favorite-title">Favorite Final Project Award – Future Skills Indonesia x TLC Indonesia x UGM (2025)</h3>
+                    <p class="achievement-description" data-i18n="achievement-favorite-desc">Achieved recognition for developing a solution-oriented final project with strong strategic thinking, innovative execution, and measurable impact in addressing real-world problems.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career vision -->
+    <section id="career-roadmap" class="section-space">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8">
+            <h2 class="section-title reveal" data-i18n="roadmap-heading">Career Roadmap</h2>
+            <p class="roadmap-intro reveal" data-i18n="roadmap-intro">A vision for my career journey</p>
+            <ol class="roadmap-list glass-card reveal" id="roadmap-list" aria-label="Career aspiration timeline" data-i18n-aria="roadmap-aria"></ol>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-space">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8">
+            <h2 class="section-title reveal" data-i18n="contact-heading">Let's Connect</h2>
+            <p class="contact-subtitle reveal mx-auto mt-6 max-w-xl text-center" data-i18n="contact-subtitle">Feel free to reach out through any of these platforms</p>
+            <div class="contact-buttons reveal">
+                <a href="https://www.linkedin.com/in/zaneta-zaskiamelia-sofyan-16094b269/" class="contact-btn outline-button linkedin-btn" title="LinkedIn" aria-label="LinkedIn"><span>LinkedIn</span></a>
+                <a href="https://drive.google.com/file/d/137LVpqXYSoNMwV1R0KW7v_0qTGaj1Hsq/view?usp=sharing" class="contact-btn primary-button cv-btn" title="Download CV" aria-label="Download CV"><span>Download CV</span></a>
+                <span class="opportunity-badge" id="opportunity-badge" hidden><span class="opportunity-dot" aria-hidden="true"></span><span id="opportunity-label" data-i18n="opportunity-text">Open to opportunities</span></span>
+                <a href="https://wa.me/6285828806330" class="contact-btn outline-button whatsapp-btn" title="WhatsApp" aria-label="WhatsApp"><span>WhatsApp</span></a>
+                <a href="zanetacc36b@gmail.com" class="contact-btn outline-button email-btn" title="Email" aria-label="Email"><span>Email</span></a>
+            </div>
+            <form class="glass-card contact-form reveal" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                <input type="hidden" name="form-name" value="contact">
+                <p class="hidden"><label>Do not fill this out: <input name="bot-field"></label></p>
+                <div class="form-grid">
+                    <label><span data-i18n="form-name">Name</span><input type="text" name="name" autocomplete="name" required></label>
+                    <label><span data-i18n="form-email">Email</span><input type="email" name="email" autocomplete="email" required></label>
+                </div>
+                <label><span data-i18n="form-message">Message</span><textarea name="message" rows="5" required></textarea></label>
+                <button class="primary-button magnetic-button" type="submit" data-i18n="form-submit">Send message</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="project-modal" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="project-modal-title" aria-label="Project details" data-i18n-aria="project-modal-label">
+        <div class="project-modal-panel glass-card">
+            <button class="project-modal-close" id="project-modal-close" type="button" aria-label="Close project details" data-i18n-aria="project-modal-close">×</button>
+            <div class="project-modal-image"><img id="project-modal-image" alt=""></div>
+            <h2 class="project-modal-title" id="project-modal-title"></h2>
+            <p class="project-modal-description" id="project-modal-description"></p>
+            <div class="project-modal-links" id="project-modal-links" hidden></div>
+            <div id="project-modal-case-fields" class="project-modal-case-fields" hidden></div>
+        </div>
+    </div>
+
+    <div class="command-palette" id="command-palette" hidden role="dialog" aria-modal="true" aria-labelledby="command-palette-title">
+        <div class="command-palette-panel glass-card">
+            <h2 class="command-palette-title" id="command-palette-title" data-i18n="command-title">Command palette</h2>
+            <label class="sr-only" for="command-search" data-i18n="command-search-label">Search sections and actions</label>
+            <input id="command-search" class="command-search" type="search" autocomplete="off" placeholder="Search sections and actions..." data-i18n-placeholder="command-search-placeholder">
+            <ul class="command-results" id="command-results" aria-label="Search results" data-i18n-aria="command-results-label"></ul>
+            <p class="command-empty" id="command-empty" hidden data-i18n="command-no-results">No results found</p>
+        </div>
+    </div>
+
+    <div class="sharing-lightbox" id="sharing-lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="sharing-lightbox-caption" aria-label="Activity photo" data-i18n-aria="sharing-lightbox-label">
+        <button class="sharing-lightbox-close" type="button" aria-label="Close photo" data-i18n-aria="sharing-close-photo">×</button>
+        <button class="sharing-lightbox-control sharing-lightbox-prev" type="button" aria-label="Previous photo" data-i18n-aria="sharing-previous-photo">‹</button>
+        <figure class="sharing-lightbox-figure">
+            <div class="sharing-lightbox-image-wrap">
+                <span class="sharing-photo-fallback" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="7" y="9" width="34" height="30" rx="5"></rect><circle cx="18" cy="19" r="3"></circle><path d="m9 34 10-10 7 7 5-5 8 8"></path></svg>
+                </span>
+                <img id="sharing-lightbox-image" alt="">
+            </div>
+            <figcaption class="sharing-lightbox-caption" id="sharing-lightbox-caption"></figcaption>
+        </figure>
+        <button class="sharing-lightbox-control sharing-lightbox-next" type="button" aria-label="Next photo" data-i18n-aria="sharing-next-photo">›</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; <span id="current-year">2024</span> Zaneta Zaskiamelia Sofyan. All rights reserved.</p>
+    </footer>
+
+    <script src="vendor/p5.min.js"></script>
+    <script src="src/sketches/network.js"></script>
+    <script src="src/sketches/shape3d.js"></script>
+    <script src="src/data/sharing.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

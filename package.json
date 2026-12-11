@@ -1,0 +1,16 @@
+{
+  "name": "zaneta-portfolio",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./dist/style.css --minify",
+    "build": "npm run build:css && node scripts/copy-p5.js",
+    "dev": "tailwindcss -i ./src/input.css -o ./dist/style.css --watch",
+    "start": "npx serve ."
+  },
+  "dependencies": {
+    "p5": "^1.11.11"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

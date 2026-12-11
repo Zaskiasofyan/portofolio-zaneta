@@ -1,0 +1,623 @@
+// Existing English content remains in HTML; Indonesian translations are stored here.
+const translations = {
+  id: {
+    'nav-home': 'Beranda',
+    'nav-about': 'Tentang',
+    'nav-skills': 'Keahlian',
+    'nav-projects': 'Proyek',
+    'nav-experience': 'Pengalaman',
+    'nav-achievements': 'Prestasi',
+    'nav-contact': 'Kontak',
+    'tab-hr': 'SDM & Pengembangan Manusia',
+    'tab-tech': 'Teknologi',
+    'skills-tabs-label': 'Kategori keahlian',
+    'skill-group-programming': 'Pemrograman & Web',
+    'skill-group-data': 'Data & Pembelajaran Mesin',
+    'skill-group-cloud': 'Cloud & Basis Data',
+    'skill-group-tools': 'Produktivitas & Perangkat',
+    'skill-group-programming': 'Pemrograman & Web',
+    'skill-group-data': 'Data & Pembelajaran Mesin',
+    'skill-group-cloud': 'Cloud & Basis Data',
+    'skill-group-tools': 'Produktivitas & Perangkat',
+    'skill-category-programming': 'Pemrograman & Web',
+    'skill-category-data': 'Data & Pembelajaran Mesin',
+    'skill-category-cloud': 'Cloud & Basis Data',
+    'skill-category-tools': 'Produktivitas & Perangkat',
+    'hr-human-resource': 'Pengembangan Sumber Daya Manusia',
+    'hr-learning-development': 'Pembelajaran & Pengembangan',
+    'hr-performance-management': 'Manajemen kinerja',
+    'hr-performance-appraisal': 'Penilaian kinerja',
+    'hr-talent-development': 'Pengembangan talenta',
+    'hr-structured-training': 'Pelatihan terstruktur',
+    'hr-leadership': 'Kepemimpinan',
+    'hr-communication': 'Komunikasi',
+    'hr-strategic-thinking': 'Pemikiran strategis',
+    'hr-category-learning': 'Pembelajaran & Pengembangan',
+    'hr-category-performance': 'Manajemen kinerja',
+    'hr-category-leadership': 'Kepemimpinan',
+    'skill-javascript': 'JAVASCRIPT',
+    'skill-css': 'CSS',
+    'skill-aws': 'AWS',
+    'skill-mysql': 'MySQL',
+    'skill-gsheet': 'Google Sheets',
+    'skill-notion': 'Notion',
+    'skill-python': 'Python',
+    'skill-react': 'React',
+    'skill-nodejs': 'Node.js',
+    'skill-notion': 'Notion',
+    'skill-msoffice': 'Microsoft Office',
+    'skill-lms': 'LMS',
+    'skill-html': 'HTML',
+    'skill-sklearn': 'scikit-learn',
+    'skill-numpy': 'NumPy',
+    'skill-pandas': 'Pandas',
+    'skill-matp': 'matp',
+    'skill-supabase': 'Supabase',
+    'skill-trello': 'Trello',
+    'gallery-label': 'Galeri foto',
+    'gallery-open': 'Buka foto {index} dari 12',
+    'gallery-image-alt': 'Foto Zaneta Zaskiamelia Sofyan, {index} dari 12',
+    'gallery-close': 'Tutup foto',
+    'gallery-previous': 'Foto sebelumnya',
+    'gallery-next': 'Foto berikutnya',
+    'gallery-lightbox': 'Tampilan foto',
+    'hero-eyebrow': 'Orang · Pembelajaran · Teknologi',
+    'hero-tagline': 'Mahasiswa Pendidikan Komputer | Penggemar Teknologi | Spesialis SDM',
+    'hero-photo-alt': 'Foto Zaneta Zaskiamelia Sofyan',
+    'cta': 'Lihat Karya Saya',
+    'about-heading': 'Tentang Saya',
+    'about-text': 'Saya Zaneta Zaskiamelia Sofyan, mahasiswa Pendidikan Komputer dengan fokus kuat pada titik temu antara Pendidikan, Teknologi, dan Pengembangan Sumber Daya Manusia.\n\nSaya bersemangat merancang pengalaman pembelajaran yang berdampak, mengembangkan sistem pendidikan digital, dan mengoptimalkan kinerja manusia melalui pelatihan terstruktur serta pendekatan berbasis data.\n\nDengan pengalaman langsung memimpin tim lintas fungsi, mengelola program pembelajaran, dan mengembangkan kerangka akademik, saya telah mengerjakan berbagai inisiatif terkait Pembelajaran & Pengembangan, manajemen kinerja, dan inovasi EdTech. Latar belakang saya memadukan keterampilan teknis dalam pengembangan web dan alat data dengan kemampuan kepemimpinan, komunikasi, dan pemikiran strategis yang kuat.\n\nSaya bercita-cita menjadi agen perubahan dalam ekosistem pendidikan dan SDM, memanfaatkan teknologi untuk menciptakan solusi pembelajaran yang dapat diskalakan serta memberdayakan individu untuk mencapai potensi penuh mereka.',
+    'skills-heading': 'Keahlian',
+    'hard-skills': 'Keahlian Teknis',
+    'soft-skills': 'Keahlian Interpersonal',
+    'projects-heading': 'Proyek Unggulan',
+    'experience-heading': 'Pengalaman & Magang',
+    'achievements-heading': 'Prestasi',
+    'contact-heading': 'Mari Terhubung',
+    'contact-subtitle': 'Silakan menghubungi saya melalui salah satu platform berikut',
+    'form-name': 'Nama',
+    'form-email': 'Email',
+    'form-message': 'Pesan',
+    'form-submit': 'Kirim pesan',
+    'soft-data-learning': 'Pembelajaran Berbasis Data',
+    'soft-strategy': 'Perencanaan Strategi',
+    'soft-teamwork': 'Kolaborasi dan Kerja Sama Tim',
+    'soft-navigation': 'Navigasi Waktu dan Tim',
+    'soft-speaking': 'Berbicara di Depan Umum',
+    'soft-research': 'Penelitian dan Analisis',
+    'soft-marketing': 'Penggemar Pemasaran Digital',
+    'soft-curriculum': 'Pengembangan Kurikulum',
+    'project-kmeans-title': 'Pengelompokan K-Means',
+    'project-kmeans-desc': 'Proyek ini menganalisis perilaku belanja pelanggan menggunakan pembelajaran mesin untuk membentuk kelompok pelanggan yang berbeda. Dengan memahami kelompok tersebut, bisnis dapat membuat penawaran yang dipersonalisasi dan meningkatkan loyalitas pelanggan, yang pada akhirnya mendorong penjualan dan keterlibatan',
+    'project-pa-title': 'PA (Penilaian Personal)',
+    'project-pa-desc': 'Sistem Penilaian Kinerja – Ousean School\nMengelola evaluasi kinerja untuk 60+ individu, termasuk pelacakan dasbor dan kunjungan pemantauan, berkontribusi pada 10+ penghargaan organisasi.',
+    'project-nalara-title': 'Aplikasi Nalara',
+    'project-nalara-desc': 'Nalara - Sistem Manajemen Perpustakaan Berbasis Web\nMengembangkan aplikasi berbasis web untuk peminjaman dan pengelolaan buku, memungkinkan pengguna menjelajahi, meminjam, dan melacak buku secara efisien melalui sistem yang terstruktur dan mudah digunakan.',
+    'experience-telkom-role': 'Magang Administrasi – PT Telkom Akses',
+    'experience-telkom-desc': 'Mendukung operasional administrasi pada divisi konstruksi, menangani entri data, dokumentasi, dan pembaruan inventaris. Memperoleh pengalaman langsung dalam mengelola data teknis, meningkatkan akurasi, dan mendukung alur kerja operasional harian.',
+    'experience-ousean-role': 'Magang Pengembangan Organisasi – Ousean School',
+    'experience-ousean-desc': 'Meraih 10+ penghargaan kinerja (termasuk Best of the Month – 2 bulan berturut-turut) dan menjabat sebagai PIC Performance Appraisal, mengevaluasi kinerja individu serta mendukung pengembangan talenta berbasis data.',
+    'experience-iep-role': 'Chief Executive Officer – IEP Indonesia',
+    'experience-iep-desc': 'Memimpin 40+ anggota tim, mendorong pelaksanaan program, manajemen operasional, dan inisiatif strategis, termasuk penerapan sistem terstruktur serta program digital bootcamp.',
+    'experience-marketeers-desc': 'Mewakili Marketeers sebagai duta kampus, memimpin inisiatif keterlibatan dan meningkatkan kesadaran program melalui kegiatan sosialisasi komunitas serta komunikasi digital.',
+    'achievement-top9-title': 'Top 9 Finalist – Jakarta Business Case Competition 2025',
+    'achievement-top9-desc': 'Memimpin pengembangan ERB Nexus Strategy, solusi komprehensif yang mengintegrasikan kebijakan EPR, ekosistem SustainChain, pusat pelacakan & daur ulang baterai berbasis AI, dan teknologi bioleaching untuk mengatasi tantangan lingkungan serta mempercepat jalur Indonesia menuju Net Zero Emission 2060.',
+    'achievement-favorite-title': 'Favorite Final Project Award – Future Skills Indonesia x TLC Indonesia x UGM (2025)',
+    'achievement-favorite-desc': 'Meraih pengakuan atas pengembangan proyek akhir yang berorientasi pada solusi dengan pemikiran strategis yang kuat, eksekusi inovatif, serta dampak terukur dalam menjawab permasalahan dunia nyata.',
+    'language-label': 'Ganti bahasa',
+    'theme-light': 'Ganti ke mode terang',
+    'theme-dark': 'Ganti ke mode gelap',
+    'menu-open': 'Buka menu',
+    'menu-close': 'Tutup menu'
+  }
+};
+
+const HERO_PHOTO_PATH = 'foto-me/GAMBAR1.png';
+const PHOTO_PATHS = [
+  'foto-me/GAMBAR1.png',
+  'foto-me/GAMBAR2.png',
+  'foto-me/GAMBAR3.png',
+  'foto-me/GAMBAR4.png',
+  'foto-me/GAMBAR5.png',
+  'foto-me/GAMBAR6.png',
+  'foto-me/GAMBAR7.png',
+  'foto-me/GAMBAR8.png',
+  'foto-me/GAMBAR9.png',
+  'foto-me/GAMBAR10.png',
+  'foto-me/GAMBAR11.png',
+  'foto-me/GAMBAR12.png'
+];
+
+const SKILL_CATEGORY_KEYS = {
+  'Programming & Web': 'skill-category-programming',
+  'Data & ML': 'skill-category-data',
+  'Cloud & Database': 'skill-category-cloud',
+  'Productivity & Tools': 'skill-category-tools'
+};
+
+const TECH_SKILLS = [
+  { path: 'https://icon2.cleanpng.com/20180810/ekz/11448a7a96ee808a3cdbaf0df9570976.webp', labelKey: 'skill-javascript', label: 'JAVASCRIPT', category: 'Programming & Web' },
+  { path: 'hardskills/css.png', labelKey: 'skill-css', label: 'CSS', category: 'Programming & Web' },
+  { path: 'hardskills/html.png', labelKey: 'skill-html', label: 'HTML', category: 'Programming & Web' },
+  { path: 'hardskills/nodejs.png', labelKey: 'skill-nodejs', label: 'Node.js', category: 'Programming & Web' },
+  { path: 'hardskills/react.png', labelKey: 'skill-react', label: 'React', category: 'Programming & Web' },
+  { path: 'hardskills/python.png', labelKey: 'skill-python', label: 'Python', category: 'Programming & Web' },
+  { path: 'hardskills/numpy.png', labelKey: 'skill-numpy', label: 'NumPy', category: 'Data & ML' },
+  { path: 'hardskills/pandas.png', labelKey: 'skill-pandas', label: 'Pandas', category: 'Data & ML' },
+  { path: 'hardskills/sklearn.png', labelKey: 'skill-sklearn', label: 'scikit-learn', category: 'Data & ML', existingLabel: 'Scikit-learn' },
+  { path: 'hardskills/matp.png', labelKey: 'skill-matp', label: 'matp', category: 'Data & ML', existingLabel: 'Matplotlib' },
+  { path: 'hardskills/aws.png', labelKey: 'skill-aws', label: 'AWS', category: 'Cloud & Database' },
+  { path: 'hardskills/MySQL.png', labelKey: 'skill-mysql', label: 'MySQL', category: 'Cloud & Database', previousPath: 'hardskills/mysql.png' },
+  { path: 'hardskills/supabase.png', labelKey: 'skill-supabase', label: 'Supabase', category: 'Cloud & Database' },
+  { path: 'hardskills/gsheet.png', labelKey: 'skill-gsheet', label: 'Google Sheets', category: 'Productivity & Tools' },
+  { path: 'hardskills/LMS.png', labelKey: 'skill-lms', label: 'LMS', category: 'Productivity & Tools', existingLabel: 'Learning Management Systems' },
+  { path: 'hardskills/msoffice.png', labelKey: 'skill-msoffice', label: 'Microsoft Office', category: 'Productivity & Tools' },
+  { path: 'hardskills/notion.png', labelKey: 'skill-notion', label: 'Notion', category: 'Productivity & Tools' },
+  { path: 'hardskills/trello.png', labelKey: 'skill-trello', label: 'Trello', category: 'Productivity & Tools' }
+];
+
+const HR_PEOPLE_SKILLS = [
+  { label: 'Human Resource Development', labelKey: 'hr-human-resource', category: 'Learning & Development', categoryKey: 'hr-category-learning' },
+  { label: 'Learning & Development', labelKey: 'hr-learning-development', category: 'Learning & Development', categoryKey: 'hr-category-learning' },
+  { label: 'Structured training', labelKey: 'hr-structured-training', category: 'Learning & Development', categoryKey: 'hr-category-learning' },
+  { label: 'Performance management', labelKey: 'hr-performance-management', category: 'Performance management', categoryKey: 'hr-category-performance' },
+  { label: 'Performance Appraisal', labelKey: 'hr-performance-appraisal', category: 'Performance management', categoryKey: 'hr-category-performance' },
+  { label: 'Talent development', labelKey: 'hr-talent-development', category: 'Performance management', categoryKey: 'hr-category-performance' },
+  { label: 'Leadership', labelKey: 'hr-leadership', category: 'Leadership', categoryKey: 'hr-category-leadership' },
+  { label: 'Communication', labelKey: 'hr-communication', category: 'Leadership', categoryKey: 'hr-category-leadership' },
+  { label: 'Strategic thinking', labelKey: 'hr-strategic-thinking', category: 'Leadership', categoryKey: 'hr-category-leadership' }
+];
+
+document.documentElement.classList.add('dark');
+
+const storedTheme = localStorage.getItem('portfolio-theme');
+const initialTheme = storedTheme || 'dark';
+const storedLanguage = localStorage.getItem('portfolio-language');
+let currentLanguage = storedLanguage === 'id' ? 'id' : 'en';
+
+function localizedText(key, fallback, substitutions = {}) {
+  let text = currentLanguage === 'id' ? (translations.id[key] || fallback) : fallback;
+  Object.keys(substitutions).forEach((name) => {
+    text = text.replace(`{${name}}`, substitutions[name]);
+  });
+  return text;
+}
+
+function applyTheme(theme) {
+  const light = theme === 'light';
+  document.documentElement.classList.toggle('dark', !light);
+  document.body.classList.toggle('light-theme', light);
+  localStorage.setItem('portfolio-theme', theme);
+
+  document.querySelectorAll('#theme-toggle, #theme-toggle-mobile').forEach((button) => {
+    button.setAttribute('aria-label', light ? 'Switch to dark mode' : 'Switch to light mode');
+    const icon = button.querySelector('.theme-icon');
+    if (icon) icon.textContent = light ? '☀' : '☾';
+  });
+}
+
+applyTheme(initialTheme);
+
+const heroPhoto = document.getElementById('hero-photo');
+if (heroPhoto) heroPhoto.src = HERO_PHOTO_PATH;
+
+function setLanguage(language) {
+  currentLanguage = language === 'id' ? 'id' : 'en';
+  document.documentElement.lang = currentLanguage;
+  localStorage.setItem('portfolio-language', currentLanguage);
+
+  document.querySelectorAll('[data-i18n]').forEach((element) => {
+    const key = element.dataset.i18n;
+    if (currentLanguage === 'id' && translations.id[key]) {
+      element.textContent = localizedText(key, element.textContent, { index: element.dataset.i18nIndex || '' });
+    }
+  });
+
+  document.querySelectorAll('[data-i18n-alt]').forEach((element) => {
+    const key = element.dataset.i18nAlt;
+    const fallback = element.getAttribute('alt') || '';
+    element.alt = localizedText(key, fallback, { index: element.dataset.i18nIndex || '' });
+  });
+
+  document.querySelectorAll('[data-i18n-aria]').forEach((element) => {
+    const key = element.dataset.i18nAria;
+    const fallback = element.getAttribute('aria-label') || '';
+    element.setAttribute('aria-label', localizedText(key, fallback, { index: element.dataset.i18nIndex || '' }));
+  });
+
+  if (currentLanguage === 'en') {
+    location.reload();
+    return;
+  }
+
+  document.querySelectorAll('#language-toggle, #language-toggle-mobile').forEach((button) => {
+    button.textContent = 'ID';
+  });
+}
+
+document.querySelectorAll('#language-toggle, #language-toggle-mobile').forEach((button) => {
+  button.textContent = currentLanguage === 'id' ? 'ID' : 'EN';
+  button.addEventListener('click', () => setLanguage(currentLanguage === 'en' ? 'id' : 'en'));
+});
+
+document.querySelectorAll('#theme-toggle, #theme-toggle-mobile').forEach((button) => {
+  button.addEventListener('click', () => {
+    applyTheme(document.body.classList.contains('light-theme') ? 'dark' : 'light');
+  });
+});
+
+if (currentLanguage === 'id') setLanguage('id');
+
+const navbar = document.querySelector('.navbar');
+const menuButton = document.querySelector('.menu-toggle');
+const mobileMenu = document.getElementById('mobile-menu');
+
+function setMenu(open) {
+  if (!menuButton || !mobileMenu) return;
+  menuButton.classList.toggle('open', open);
+  menuButton.setAttribute('aria-expanded', String(open));
+  menuButton.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  mobileMenu.classList.toggle('open', open);
+  mobileMenu.setAttribute('aria-hidden', String(!open));
+}
+
+menuButton?.addEventListener('click', () => {
+  setMenu(!mobileMenu.classList.contains('open'));
+});
+
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+  link.addEventListener('click', (event) => {
+    const target = document.querySelector(link.getAttribute('href'));
+    if (!target) return;
+    event.preventDefault();
+    target.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    setMenu(false);
+  });
+});
+
+document.querySelector('.cta-button')?.addEventListener('click', () => {
+  document.querySelector('#about')?.scrollIntoView({ behavior: 'smooth' });
+});
+
+document.getElementById('current-year').textContent = new Date().getFullYear();
+
+window.addEventListener('scroll', () => {
+  navbar?.classList.toggle('scrolled', window.scrollY > 40);
+}, { passive: true });
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px' });
+
+document.querySelectorAll('.reveal').forEach((element) => revealObserver.observe(element));
+
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-link');
+const sectionObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;
+    navLinks.forEach((link) => {
+      link.classList.toggle('active', link.dataset.section === entry.target.id);
+    });
+  });
+}, { rootMargin: '-35% 0px -55%', threshold: 0 });
+sections.forEach((section) => sectionObserver.observe(section));
+
+const galleryTrack = document.getElementById('gallery-track');
+const galleryLightbox = document.getElementById('gallery-lightbox');
+const lightboxImage = document.getElementById('lightbox-image');
+const lightboxCaption = document.getElementById('lightbox-caption');
+const galleryPhotos = PHOTO_PATHS
+  .filter((path) => path !== HERO_PHOTO_PATH)
+  .map((path) => ({ path, ordinal: PHOTO_PATHS.indexOf(path) + 1 }));
+const galleryScrollBehavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+let activeGalleryPhoto = 0;
+let galleryReturnFocus = null;
+
+function photoAlt(ordinal) {
+  return localizedText(
+    'gallery-image-alt',
+    `Photo of Zaneta Zaskiamelia Sofyan, ${ordinal} of 12`,
+    { index: ordinal }
+  );
+}
+
+function createGalleryItem(photo, index) {
+  const item = document.createElement('div');
+  item.className = 'gallery-item';
+  item.setAttribute('role', 'listitem');
+
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'gallery-thumb';
+  button.setAttribute('aria-label', localizedText('gallery-open', `Open photo ${photo.ordinal} of 12`, { index: photo.ordinal }));
+  button.dataset.i18nAria = 'gallery-open';
+  button.dataset.i18nIndex = String(photo.ordinal);
+  button.addEventListener('click', () => openGalleryPhoto(index, button));
+
+  const image = document.createElement('img');
+  image.src = photo.path;
+  image.alt = photoAlt(photo.ordinal);
+  image.dataset.i18nAlt = 'gallery-image-alt';
+  image.dataset.i18nIndex = String(photo.ordinal);
+  image.loading = 'lazy';
+  image.decoding = 'async';
+  image.width = 640;
+  image.height = 800;
+
+  button.appendChild(image);
+  item.appendChild(button);
+  return item;
+}
+
+function renderGallery() {
+  if (!galleryTrack) return;
+  galleryPhotos.forEach((photo, index) => galleryTrack.appendChild(createGalleryItem(photo, index)));
+}
+
+function updateLightboxPhoto() {
+  const photo = galleryPhotos[activeGalleryPhoto];
+  if (!photo || !lightboxImage || !lightboxCaption) return;
+  lightboxImage.src = photo.path;
+  lightboxImage.dataset.i18nIndex = String(photo.ordinal);
+  lightboxImage.alt = photoAlt(photo.ordinal);
+  lightboxCaption.dataset.i18n = 'gallery-image-alt';
+  lightboxCaption.dataset.i18nIndex = String(photo.ordinal);
+  lightboxCaption.textContent = photoAlt(photo.ordinal);
+}
+
+function openGalleryPhoto(index, trigger) {
+  if (!galleryLightbox) return;
+  activeGalleryPhoto = index;
+  galleryReturnFocus = trigger;
+  updateLightboxPhoto();
+  galleryLightbox.hidden = false;
+  document.body.classList.add('lightbox-open');
+  galleryLightbox.querySelector('.lightbox-close').focus();
+}
+
+function closeGallery() {
+  if (!galleryLightbox || galleryLightbox.hidden) return;
+  galleryLightbox.hidden = true;
+  document.body.classList.remove('lightbox-open');
+  if (galleryReturnFocus) galleryReturnFocus.focus();
+}
+
+function stepGalleryPhoto(direction) {
+  activeGalleryPhoto = (activeGalleryPhoto + direction + galleryPhotos.length) % galleryPhotos.length;
+  updateLightboxPhoto();
+}
+
+renderGallery();
+
+document.getElementById('gallery-prev')?.addEventListener('click', () => {
+  const item = galleryTrack?.querySelector('.gallery-item');
+  if (item) galleryTrack.scrollBy({ left: -(item.getBoundingClientRect().width + 16), behavior: galleryScrollBehavior });
+});
+
+document.getElementById('gallery-next')?.addEventListener('click', () => {
+  const item = galleryTrack?.querySelector('.gallery-item');
+  if (item) galleryTrack.scrollBy({ left: item.getBoundingClientRect().width + 16, behavior: galleryScrollBehavior });
+});
+
+galleryTrack?.addEventListener('keydown', (event) => {
+  if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+    const direction = event.key === 'ArrowRight' ? 1 : -1;
+    const item = galleryTrack.querySelector('.gallery-item');
+    if (item) galleryTrack.scrollBy({ left: direction * (item.getBoundingClientRect().width + 16), behavior: galleryScrollBehavior });
+  }
+});
+
+galleryLightbox?.querySelector('.lightbox-close').addEventListener('click', closeGallery);
+galleryLightbox?.querySelector('.lightbox-prev').addEventListener('click', () => stepGalleryPhoto(-1));
+galleryLightbox?.querySelector('.lightbox-next').addEventListener('click', () => stepGalleryPhoto(1));
+galleryLightbox?.addEventListener('click', (event) => {
+  if (event.target === galleryLightbox) closeGallery();
+});
+
+let swipeStartX = null;
+galleryLightbox?.querySelector('.lightbox-figure').addEventListener('pointerdown', (event) => {
+  if (event.pointerType === 'touch') {
+    swipeStartX = event.clientX;
+    event.currentTarget.setPointerCapture(event.pointerId);
+  }
+});
+galleryLightbox?.querySelector('.lightbox-figure').addEventListener('pointerup', (event) => {
+  if (swipeStartX === null) return;
+  const distance = event.clientX - swipeStartX;
+  swipeStartX = null;
+  if (Math.abs(distance) > 55) stepGalleryPhoto(distance < 0 ? 1 : -1);
+});
+
+const skillPanel = document.getElementById('skills-tabpanel');
+const skillTabs = Array.from(document.querySelectorAll('[data-skill-tab]'));
+const techGroups = [
+  { category: 'Programming & Web', titleKey: 'skill-group-programming' },
+  { category: 'Data & ML', titleKey: 'skill-group-data' },
+  { category: 'Cloud & Database', titleKey: 'skill-group-cloud' },
+  { category: 'Productivity & Tools', titleKey: 'skill-group-tools' }
+];
+const hrGroups = [
+  { category: 'Learning & Development', titleKey: 'hr-category-learning' },
+  { category: 'Performance management', titleKey: 'hr-category-performance' },
+  { category: 'Leadership', titleKey: 'hr-category-leadership' }
+];
+
+function createSkillCard(skill) {
+  const card = document.createElement('article');
+  card.className = `skill-card${skill.path ? '' : ' text-skill'}`;
+  card.tabIndex = 0;
+
+  if (skill.path) {
+    const icon = document.createElement('span');
+    icon.className = 'skill-icon';
+    const image = document.createElement('img');
+    image.src = skill.path;
+    image.alt = localizedText(skill.labelKey, skill.label);
+    image.dataset.i18nAlt = skill.labelKey;
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    image.width = 72;
+    image.height = 72;
+    icon.appendChild(image);
+    card.appendChild(icon);
+    if (skill.existingLabel) {
+      const oldLabel = document.createElement('span');
+      oldLabel.className = 'sr-only';
+      oldLabel.textContent = skill.existingLabel;
+      card.appendChild(oldLabel);
+    }
+  }
+
+  const label = document.createElement('span');
+  label.className = 'skill-name';
+  label.dataset.i18n = skill.labelKey;
+  label.textContent = localizedText(skill.labelKey, skill.label);
+  card.appendChild(label);
+
+  const category = document.createElement('span');
+  category.className = 'skill-category';
+  category.dataset.i18n = skill.categoryKey || SKILL_CATEGORY_KEYS[skill.category];
+  category.textContent = localizedText(category.dataset.i18n, skill.category);
+  card.appendChild(category);
+  return card;
+}
+
+function renderSkillsTab(tabName, animate = true) {
+  if (!skillPanel) return;
+  const isTech = tabName === 'tech';
+  const groups = isTech ? techGroups : hrGroups;
+  const skills = isTech ? TECH_SKILLS : HR_PEOPLE_SKILLS;
+  const content = document.createDocumentFragment();
+
+  if (isTech) {
+    const heading = document.createElement('h3');
+    heading.className = 'skills-tab-heading';
+    heading.dataset.i18n = 'hard-skills';
+    heading.textContent = localizedText('hard-skills', 'Hard Skills');
+    content.appendChild(heading);
+  }
+
+  groups.forEach((group) => {
+    const section = document.createElement('section');
+    section.className = 'skill-group';
+    const heading = document.createElement('h3');
+    heading.className = 'skill-group-title';
+    heading.dataset.i18n = group.titleKey;
+    heading.textContent = localizedText(group.titleKey, group.category);
+    const grid = document.createElement('div');
+    grid.className = 'skills-card-grid';
+
+    skills.filter((skill) => skill.category === group.category).forEach((skill) => {
+      grid.appendChild(createSkillCard(skill));
+    });
+
+    section.append(heading, grid);
+    content.appendChild(section);
+  });
+
+  skillPanel.replaceChildren(content);
+  skillPanel.setAttribute('aria-labelledby', isTech ? 'tab-tech' : 'tab-hr');
+  skillPanel.classList.remove('enter');
+  if (animate) requestAnimationFrame(() => skillPanel.classList.add('enter'));
+
+  skillTabs.forEach((tab) => {
+    const selected = tab.dataset.skillTab === tabName;
+    tab.classList.toggle('active', selected);
+    tab.setAttribute('aria-selected', String(selected));
+    tab.tabIndex = selected ? 0 : -1;
+  });
+}
+
+skillTabs.forEach((tab) => {
+  tab.addEventListener('click', () => renderSkillsTab(tab.dataset.skillTab));
+  tab.addEventListener('keydown', (event) => {
+    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+    event.preventDefault();
+    let nextIndex = skillTabs.indexOf(tab);
+    if (event.key === 'ArrowLeft') nextIndex = (nextIndex - 1 + skillTabs.length) % skillTabs.length;
+    if (event.key === 'ArrowRight') nextIndex = (nextIndex + 1) % skillTabs.length;
+    if (event.key === 'Home') nextIndex = 0;
+    if (event.key === 'End') nextIndex = skillTabs.length - 1;
+    skillTabs[nextIndex].focus();
+    renderSkillsTab(skillTabs[nextIndex].dataset.skillTab);
+  });
+});
+
+renderSkillsTab('hr', false);
+
+if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  const glow = document.querySelector('.cursor-glow');
+  window.addEventListener('pointermove', (event) => {
+    if (!glow) return;
+    glow.style.left = `${event.clientX}px`;
+    glow.style.top = `${event.clientY}px`;
+    glow.style.opacity = '1';
+  });
+  document.addEventListener('mouseleave', () => {
+    if (glow) glow.style.opacity = '0';
+  });
+
+  document.querySelectorAll('.tilt-card').forEach((card) => {
+    card.addEventListener('pointermove', (event) => {
+      const rect = card.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width - 0.5;
+      const y = (event.clientY - rect.top) / rect.height - 0.5;
+      card.style.transform = `perspective(900px) rotateX(${(-y * 5).toFixed(2)}deg) rotateY(${(x * 5).toFixed(2)}deg) translateY(-4px)`;
+    });
+    card.addEventListener('pointerleave', () => {
+      card.style.transform = '';
+    });
+  });
+
+  document.querySelectorAll('.magnetic-button').forEach((button) => {
+    button.addEventListener('pointermove', (event) => {
+      const rect = button.getBoundingClientRect();
+      const x = event.clientX - rect.left - rect.width / 2;
+      const y = event.clientY - rect.top - rect.height / 2;
+      button.style.transform = `translate(${x * 0.12}px, ${y * 0.12}px)`;
+    });
+    button.addEventListener('pointerleave', () => {
+      button.style.transform = '';
+    });
+  });
+}
+
+document.addEventListener('keydown', (event) => {
+  if (galleryLightbox && !galleryLightbox.hidden) {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      closeGallery();
+      return;
+    }
+    if (event.key === 'ArrowLeft') {
+      event.preventDefault();
+      stepGalleryPhoto(-1);
+      return;
+    }
+    if (event.key === 'ArrowRight') {
+      event.preventDefault();
+      stepGalleryPhoto(1);
+      return;
+    }
+    if (event.key === 'Tab') {
+      const focusable = Array.from(galleryLightbox.querySelectorAll('button:not([disabled])'));
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    }
+  } else if (event.key === 'Escape') {
+    setMenu(false);
+  }
+});
